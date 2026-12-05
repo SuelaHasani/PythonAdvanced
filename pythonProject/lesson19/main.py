@@ -67,4 +67,3 @@ col1,col2 = st.columns(2)
 col1.metric("Total books",total_books)
 col2.metric("Unique titles",unique_titles)
 
-
